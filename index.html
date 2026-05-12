@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Founders Toolkit</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>AI Founders Toolkit</h1>
+      <p>Start to collect feedback on my problem.</p>
+    </header>
+
+    <section class="card">
+      <h2>Problem & Stakeholder Feedback</h2>
+      <form id="feedback-form">
+        <label>
+          Describe the business problem
+          <textarea id="problem" rows="5" placeholder="Describe the business problem you want to tackle" required></textarea>
+        </label>
+
+        <fieldset>
+          <legend>Stakeholder 1</legend>
+          <label>
+            Does this problem resonate with them?
+            <textarea id="stakeholder1-resonate" rows="3" placeholder="How does this problem land for them?" required></textarea>
+          </label>
+          <label>
+            What aspects do they think matter most?
+            <textarea id="stakeholder1-matter" rows="3" placeholder="What matters most to them about this problem?" required></textarea>
+          </label>
+          <label>
+            What questions or concerns come to mind?
+            <textarea id="stakeholder1-questions" rows="3" placeholder="Questions or concerns they raise" required></textarea>
+          </label>
+          <label>
+            What are you missing about this problem?
+            <textarea id="stakeholder1-missing" rows="3" placeholder="What important context is missing?" required></textarea>
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Stakeholder 2</legend>
+          <label>
+            Does this problem resonate with them?
+            <textarea id="stakeholder2-resonate" rows="3" placeholder="How does this problem land for them?" required></textarea>
+          </label>
+          <label>
+            What aspects do they think matter most?
+            <textarea id="stakeholder2-matter" rows="3" placeholder="What matters most to them about this problem?" required></textarea>
+          </label>
+          <label>
+            What questions or concerns come to mind?
+            <textarea id="stakeholder2-questions" rows="3" placeholder="Questions or concerns they raise" required></textarea>
+          </label>
+          <label>
+            What are you missing about this problem?
+            <textarea id="stakeholder2-missing" rows="3" placeholder="What important context is missing?" required></textarea>
+          </label>
+        </fieldset>
+
+        <div class="actions">
+          <button type="submit" class="primary">Save Problem and Feedback</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Saved Feedback</h2>
+      <div id="summary-output" class="summary-output">
+        <p class="empty-state">Enter the problem and feedback, then save to show the summary here.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

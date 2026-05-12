@@ -1,0 +1,182 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f7f8fb;
+  color: #1f2937;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px 20px 48px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 2.5vw, 3rem);
+}
+
+p {
+  margin: 12px auto 0;
+  max-width: 640px;
+  line-height: 1.7;
+  color: #4b5563;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: 0 18px 80px rgba(15, 23, 42, 0.05);
+  margin-bottom: 24px;
+}
+
+.card h2 {
+  margin-top: 0;
+  font-size: 1.35rem;
+}
+
+form label,
+fieldset {
+  display: block;
+  width: 100%;
+}
+
+label {
+  margin-top: 18px;
+  font-weight: 600;
+  color: #374151;
+}
+
+input,
+textarea {
+  width: 100%;
+  border: 1px solid #d1d5db;
+  border-radius: 14px;
+  padding: 14px 16px;
+  margin-top: 8px;
+  font-size: 1rem;
+  background: #f9fafb;
+  color: #111827;
+}
+
+textarea {
+  resize: vertical;
+}
+
+fieldset {
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 18px 18px 14px;
+  margin-top: 18px;
+}
+
+legend {
+  font-weight: 700;
+  color: #111827;
+  padding: 0 6px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+button {
+  cursor: pointer;
+  border: 1px solid transparent;
+  border-radius: 14px;
+  padding: 14px 20px;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+button.primary {
+  background: #2563eb;
+  color: white;
+}
+
+button:hover {
+  opacity: 0.95;
+}
+
+.summary-output {
+  display: grid;
+  gap: 18px;
+}
+
+.summary-card {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 20px;
+  padding: 20px;
+}
+
+.summary-card-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: baseline;
+  margin-bottom: 14px;
+}
+
+.summary-card-header h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.summary-date {
+  margin: 0;
+  color: #6b7280;
+  font-size: 0.95rem;
+}
+
+.summary-problem {
+  margin-bottom: 18px;
+}
+
+.summary-section {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 18px;
+  padding: 18px;
+}
+
+.summary-output h3,
+.summary-section h4 {
+  margin-top: 0;
+}
+
+.summary-output p {
+  margin: 0.75rem 0;
+  line-height: 1.75;
+  color: #334155;
+}
+
+.empty-state {
+  margin: 0;
+  color: #6b7280;
+}
+
+@media (max-width: 640px) {
+  .actions {
+    flex-direction: column;
+  }
+}
